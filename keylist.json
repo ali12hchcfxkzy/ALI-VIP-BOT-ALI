@@ -158,5 +158,13 @@
     "banned": false,
     "devices": 0,
     "last_seen": null
+  },
+  "5UXF-354T-UQYZ-VNBX": {
+    "active": true,
+    "expiry": "2026-11-26",
+    "created_at": "2026-11-25",
+    "banned": false,
+    "devices": 0,
+    "last_seen": null
   }
 }
